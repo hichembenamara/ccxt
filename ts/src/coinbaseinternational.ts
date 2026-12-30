@@ -973,7 +973,7 @@ export default class coinbaseinternational extends Exchange {
             'start_timestamp': sinceResolved,
             'end_timestamp': now,
         };
-        if (limit !== undefined) {
+        if ((since !== undefined) && (limit !== undefined)) {
             const endTimestamp = this.sum (sinceResolved, limit * duration);
             request['end_timestamp'] = endTimestamp;
         }

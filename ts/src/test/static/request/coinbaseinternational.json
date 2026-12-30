@@ -70,7 +70,7 @@
                 "description": "swap fetchFundingRateHistory",
                 "options": { "route": "coinbase", "routeBackend": false },
                 "method": "fetchFundingRateHistory",
-                "url": "https://drb.coinbase.com/api/v2/public/get_funding_rate_history?instrument_name=BTC_USDC-PERPETUAL&start_timestamp=1786266184878&end_timestamp=1786276984878",
+                "url": "https://drb.coinbase.com/api/v2/public/get_funding_rate_history?instrument_name=BTC_USDC-PERPETUAL&start_timestamp=1786266184878&end_timestamp=1788858184878",
                 "input": [
                     "BTC/USDC:USDC",
                     null,
