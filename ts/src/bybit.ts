@@ -7788,7 +7788,7 @@ export default class bybit extends Exchange {
         //
         const data = this.safeDict (response, 'result');
         const rows = this.safeList (data, 'list', []);
-        return this.parseBorrowRateHistory (rows, code, sinceResolved, limit);
+        return this.parseBorrowRateHistory (rows, code, since, limit);
     }
 
     override parseBorrowInterest (info: Dict, market: Market = undefined): BorrowInterest {
